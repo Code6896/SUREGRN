@@ -21,7 +21,7 @@ For a short execution check on CPU:
 python train.py --device cpu --epochs 1 --output runs/smoke
 ```
 
-The SKNSH configuration is in `configs/sknsh.json`: 8 latent states, 3 GAT layers, a maximum of 8 residual channels per node, a global budget of 2N channels per layer, and relation-kernel rank 16. Each run starts from random initialization with seed 8888. Outputs include the selected checkpoint, training log, validation/test metrics, and per-TF metrics.
+`SKNSH_DEFAULTS` in `train.py` sets 8 latent states, 3 GAT layers, a maximum of 8 residual channels per node, a global budget of 2N channels per layer, and relation-kernel rank 16. Each run starts from random initialization with seed 8888. Outputs include the selected checkpoint, training log, validation/test metrics, and per-TF metrics.
 
 ## Code
 
